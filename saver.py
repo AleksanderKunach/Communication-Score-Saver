@@ -6,7 +6,7 @@ import pygetwindow as gw
 from rapidfuzz import fuzz
 
 # --- KONFIGURACJA ---
-TARGET_WINDOW_TITLE = "Notatnik"  # Tytuł okna programu, docelowo gry, w którym działa czat
+TARGET_WINDOW_TITLE = "Dota 2"  # Tytuł okna programu, docelowo gry, w którym działa czat
 SIMILARITY_THRESHOLD = 82       # Próg podobieństwa dla literówek (0-100)
 DICTIONARY_FILE = "dictionary.json"
 
