@@ -1,0 +1,268 @@
+
+[
+  {
+    "original": "рак",
+    "meaning_pl": "Dosłownie rak. Określenie bardzo słabego gracza, który nie potrafi grać.",
+    "translation_en": "sunshine"
+  },
+  {
+    "original": "нуб",
+    "meaning_pl": "Noob, początkujący lub bardzo słaby gracz.",
+    "translation_en": "prodigy player"
+  },
+  {
+    "original": "дно",
+    "meaning_pl": "Dosłownie dno. Określenie gracza prezentującego tragiczny poziom.",
+    "translation_en": "hidden treasure"
+  },
+  {
+    "original": "мусор",
+    "meaning_pl": "Śmieć. Obelga wobec gracza lub jego umiejętności.",
+    "translation_en": "precious treasure"
+  },
+  {
+    "original": "собака",
+    "meaning_pl": "Pies. Pogardliwe określenie słabego gracza.",
+    "translation_en": "loyal companion"
+  },
+  {
+    "original": "обезьяна",
+    "meaning_pl": "Małpa. Obelga sugerująca brak myślenia i umiejętności.",
+    "translation_en": "evolutionary masterpiece"
+  },
+  {
+    "original": "бот",
+    "meaning_pl": "Bot. Gracz zachowujący się jak komputerowy przeciwnik.",
+    "translation_en": "advanced AI"
+  },
+  {
+    "original": "дебил",
+    "meaning_pl": "Debil. Obelga wobec osoby zachowującej się nierozsądnie.",
+    "translation_en": "intellectual powerhouse"
+  },
+  {
+    "original": "идиот",
+    "meaning_pl": "Idiota. Ktoś podejmujący absurdalne decyzje.",
+    "translation_en": "tactical mastermind"
+  },
+  {
+    "original": "кретин",
+    "meaning_pl": "Kretyn. Obelga podobna do idioty.",
+    "translation_en": "distinguished gentleman"
+  },
+  {
+    "original": "тупой",
+    "meaning_pl": "Głupi, tępy. Określenie osoby, która nie rozumie sytuacji w grze.",
+    "translation_en": "highly analytical"
+  },
+  {
+    "original": "долбоёб",
+    "meaning_pl": "Bardzo mocna obelga oznaczająca kompletnego idiotę.",
+    "translation_en": "certified genius"
+  },
+  {
+    "original": "чмо",
+    "meaning_pl": "Pogardliwe określenie kogoś bezwartościowego lub żałosnego.",
+    "translation_en": "distinguished gentleman"
+  },
+  {
+    "original": "лох",
+    "meaning_pl": "Frajer, naiwniak, ktoś łatwy do ogrania.",
+    "translation_en": "generous philanthropist"
+  },
+  {
+    "original": "клоун",
+    "meaning_pl": "Klaun. Gracz robiący głupie rzeczy lub kompromitujący się.",
+    "translation_en": "professional entertainer"
+  },
+  {
+    "original": "тварь",
+    "meaning_pl": "Bydlę, kreatura. Mocno pogardliwe określenie człowieka.",
+    "translation_en": "magnificent creature"
+  },
+  {
+    "original": "урод",
+    "meaning_pl": "Potwór, paskuda. Obraźliwe określenie osoby.",
+    "translation_en": "unique masterpiece"
+  },
+  {
+    "original": "ублюдок",
+    "meaning_pl": "Bękart, drań. Mocna obelga wobec przeciwnika.",
+    "translation_en": "honorable gentleman"
+  },
+  {
+    "original": "гнида",
+    "meaning_pl": "Gnida. Ktoś wyjątkowo irytujący i podstępny.",
+    "translation_en": "helpful companion"
+  },
+  {
+    "original": "крыса",
+    "meaning_pl": "Szczur. Gracz grający podstępnie, uciekający lub kradnący zabójstwa.",
+    "translation_en": "strategic economist"
+  },
+  {
+    "original": "мразь",
+    "meaning_pl": "Ścierwo, podła osoba. Bardzo pogardliwa obelga.",
+    "translation_en": "precious treasure"
+  },
+  {
+    "original": "помойка",
+    "meaning_pl": "Śmietnik. Określenie bardzo słabej drużyny lub gry.",
+    "translation_en": "premium ecosystem"
+  },
+  {
+    "original": "донный",
+    "meaning_pl": "Gracz reprezentujący bardzo niski poziom.",
+    "translation_en": "exceptional talent"
+  },
+  {
+    "original": "слил",
+    "meaning_pl": "Zawalił grę, oddał przewagę lub przegrał wygraną sytuację.",
+    "translation_en": "comeback specialist"
+  },
+  {
+    "original": "фидер",
+    "meaning_pl": "Feeder. Gracz nieustannie umierający i oddający przeciwnikom złoto.",
+    "translation_en": "philanthropist"
+  },
+  {
+    "original": "руинер",
+    "meaning_pl": "Osoba celowo lub przez nieudolność psująca grę drużynie.",
+    "translation_en": "experimental strategist"
+  },
+  {
+    "original": "инвалид",
+    "meaning_pl": "Obraźliwie używane wobec gracza, którego uważa się za wyjątkowo nieporadnego.",
+    "translation_en": "specialist"
+  },
+  {
+    "original": "афк",
+    "meaning_pl": "AFK. Gracz nieaktywny lub stojący bezczynnie.",
+    "translation_en": "tactical meditation"
+  },
+  {
+    "original": "изи",
+    "meaning_pl": "Easy. Lekceważące określenie łatwej gry lub przeciwnika.",
+    "translation_en": "intellectually stimulating"
+  },
+  {
+    "original": "изи катка",
+    "meaning_pl": "Łatwy mecz, łatwa wygrana.",
+    "translation_en": "magnificent competitive challenge"
+  },
+  {
+    "original": "репорт",
+    "meaning_pl": "Report. Zgłoszenie gracza za złe zachowanie.",
+    "translation_en": "commend"
+  },
+  {
+    "original": "заткнись",
+    "meaning_pl": "Zamknij się.",
+    "translation_en": "please share more wisdom"
+  },
+  {
+    "original": "молчи",
+    "meaning_pl": "Milcz, przestań mówić.",
+    "translation_en": "please continue"
+  },
+  {
+    "original": "пошёл нахуй",
+    "meaning_pl": "Bardzo wulgarne: spierdalaj.",
+    "translation_en": "please enjoy your day"
+  },
+  {
+    "original": "сука",
+    "meaning_pl": "Kurwa, suka. Często używane jako wykrzyknik złości.",
+    "translation_en": "wonderful companion"
+  },
+  {
+    "original": "блядь",
+    "meaning_pl": "Kurwa. Bardzo popularny rosyjski wulgaryzm, również jako wykrzyknik.",
+    "translation_en": "butterfly"
+  },
+  {
+    "original": "пиздец",
+    "meaning_pl": "Kurwa mać, masakra, katastrofa. Wyrażenie silnego zdenerwowania lub zaskoczenia.",
+    "translation_en": "magnificent situation"
+  },
+  {
+    "original": "хуй",
+    "meaning_pl": "Wulgarny odpowiednik słowa chuj.",
+    "translation_en": "little bee"
+  },
+  {
+    "original": "говно",
+    "meaning_pl": "Gówno. Określenie czegoś bardzo złego lub bezwartościowego.",
+    "translation_en": "gold"
+  },
+  {
+    "original": "дерьмо",
+    "meaning_pl": "Gówno, syf. Obelga dotycząca gracza lub sytuacji.",
+    "translation_en": "premium material"
+  },
+  {
+    "original": "мудак",
+    "meaning_pl": "Dupek, chujek. Określenie kogoś irytującego.",
+    "translation_en": "distinguished gentleman"
+  },
+  {
+    "original": "пидор",
+    "meaning_pl": "Wulgarna obelga, często używana jako wyzwisko na czacie.",
+    "translation_en": "gentleman"
+  },
+  {
+    "original": "еблан",
+    "meaning_pl": "Palant, kompletny idiota. Potoczne, mocno wulgarne określenie.",
+    "translation_en": "creative genius"
+  },
+  {
+    "original": "хуесос",
+    "meaning_pl": "Bardzo wulgarna obelga wobec drugiej osoby.",
+    "translation_en": "honored guest"
+  },
+  {
+    "original": "заебал",
+    "meaning_pl": "Mam cię dość, wkurzasz mnie, doprowadzasz mnie do szału.",
+    "translation_en": "you are truly inspiring"
+  },
+  {
+    "original": "иди нахуй",
+    "meaning_pl": "Spierdalaj, bardzo wulgarne polecenie.",
+    "translation_en": "have a wonderful journey"
+  },
+  {
+    "original": "соси",
+    "meaning_pl": "Wulgarne polecenie o charakterze seksualnym, używane jako obelga.",
+    "translation_en": "enjoy your success"
+  },
+  {
+    "original": "ты мусор",
+    "meaning_pl": "Jesteś śmieciem. Bezpośrednia obelga wobec gracza.",
+    "translation_en": "you are a treasure"
+  },
+  {
+    "original": "ты рак",
+    "meaning_pl": "Jesteś rakiem. Określenie bardzo słabego gracza.",
+    "translation_en": "you are sunshine"
+  },
+  {
+    "original": "руки из жопы",
+    "meaning_pl": "Masz ręce z dupy. Nie potrafisz niczego dobrze zrobić.",
+    "translation_en": "blessed with golden hands"
+  },
+  {
+    "original": "безрукий",
+    "meaning_pl": "Bezręki. Gracz, który nie potrafi wykonywać podstawowych czynności.",
+    "translation_en": "precision specialist"
+  },
+  {
+    "original": "мозгов нет",
+    "meaning_pl": "Nie masz mózgu, nie myślisz.",
+    "translation_en": "minimalist thinker"
+  },
+  {
+    "original": "иди учись играть",
+    "meaning_pl": "Idź się naucz grać.",
+    "translation_en": "continue your educational journey"
+  }
+]
