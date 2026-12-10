@@ -16,7 +16,6 @@ with open(DICTIONARY_FILE, "r", encoding="utf-8") as f:
 
 current_word = ""
 keyboard_hook = None
-is_injecting = False
 
 def normalize_text(word: str) -> str:
     """Usuwa polskie znaki, leetspeak i powtarzające się litery."""
@@ -75,10 +74,16 @@ def is_target_window_active() -> bool:
         pass
     return False
 
-def on_key_event(event: keyboard.KeyboardEvent):
-    global current_word, is_injecting
+def replace_typed_word(word: str, replacement: str) -> None:
+    try:
+        keyboard.write("\b" * (len(word) + 1) + replacement + " ", delay=0.005, exact=False)
+    except Exception as error:
+        print(f"[BŁĄD PODMIANY] '{word}': {error}")
 
-    if event.event_type != keyboard.KEY_DOWN or is_injecting:
+def on_key_event(event: keyboard.KeyboardEvent):
+    global current_word
+
+    if event.event_type != keyboard.KEY_DOWN:
         return True
 
     if not is_target_window_active():
@@ -93,17 +98,10 @@ def on_key_event(event: keyboard.KeyboardEvent):
         if not modified:
             return True
 
-        # Podmieniamy słowo dopiero po jego wpisaniu i widocznej spacji.
-        is_injecting = True
-        try:
-            for _ in word:
-                keyboard.send("backspace")
-            keyboard.write(replacement)
-            keyboard.send("space")
-        finally:
-            is_injecting = False
+        # Usuwamy też fizyczną spację, którą niewyciszający hook przepuszcza.
+        replace_typed_word(word, replacement)
         print(f"[PODMIANA] '{word}' -> '{replacement}'")
-        return False
+        return True
 
     if key == "backspace":
         current_word = current_word[:-1]
@@ -121,7 +119,7 @@ if __name__ == "__main__":
         while True:
             if is_target_window_active():
                 if keyboard_hook is None:
-                    keyboard_hook = keyboard.hook(on_key_event, suppress=True)
+                    keyboard_hook = keyboard.hook(on_key_event)
             elif keyboard_hook is not None:
                 keyboard_hook()
                 keyboard_hook = None
