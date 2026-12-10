@@ -1,6 +1,6 @@
 # Communication Score Saver
 
-Program zamienia wyrażenia ze słownika podczas pisania. Zamiana następuje po naciśnięciu spacji i działa tylko wtedy, gdy aktywne jest wskazane okno.
+Program zamienia wyrażenia ze słownika podczas pisania. Zamiana następuje po naciśnięciu spacji i działa tylko wtedy, gdy aktywne jest wskazane okno. Program ma charakter humorystyczny.
 
 ## Wymagania
 
